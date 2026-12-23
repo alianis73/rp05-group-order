@@ -1,10 +1,20 @@
 # Group Order Split
 
-Write one sentence here that describes your product.
+## About
 
-How to use it:
+This product helps students order food together and share the delivery cost.
 
-How to add a change:
+## How to use it
+
+1. Join a group order.
+2. Add your items.
+3. Check the total and your delivery share.
+
+## How to add a change
+
+1. Create a branch from an issue.
+2. Make your change, commit it and open a pull request.
+3. Ask a teammate to review and approve it before merging.
 
 ## Team
 
