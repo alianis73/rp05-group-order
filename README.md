@@ -6,4 +6,12 @@ How to use it:
 
 How to add a change:
 
-Team:
+## Team
+
+Ammar Almarzooq: Product Owner
+
+Ali Al-Ali: Software Developer
+
+Mohammed Al-almohsan: QA Tester
+
+Abdullah Al-fadel: QA Engineer
